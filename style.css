@@ -1,0 +1,195 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.first{
+    background-color: #1C2A3A;
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    h1{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 10vh;
+    }
+
+}
+.about{
+    background-color: #FFECC0;
+    margin: 20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    height:22vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding:100px;
+    .about-title{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+    }
+    .about-para{
+        text-align: center;
+    }
+}
+.education{
+    background-color: #FFC29B;
+    margin: 20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    .edu1{
+
+      background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+        
+    }
+    .edu2{
+            background-color: white;
+            width: 50%;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 15px;
+       
+    }
+    h1{
+        margin-top: 20px;
+    }
+}
+.skill{
+    background-color: #F39F9F;
+    margin: 20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    .skill1{
+        background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .skill2{
+        background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       font-weight: bold;
+    }
+    .skill3{
+        background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .skill4{
+        background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       font-weight: bold;
+    }
+}
+.project{
+    background-color: #B95E82;
+    margin: 20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    .pro1{
+         background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+      
+    }
+    .pro2{
+         background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+      
+    }
+    .pro3{
+         background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       
+    }
+}
+.contact{
+    background-color: lightgrey;
+    margin: 20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    height:auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+   .con1{
+       background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       
+   }.con2{
+       background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       
+   }
+   .con3{
+       background-color: white;
+      width: 50%;
+      padding: 10px;
+      text-align: center;
+       
+   }
+}
+.footer{
+    background-color: #1C2A3A;
+    display: flex;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    
+
+}
